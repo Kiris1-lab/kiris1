@@ -13,8 +13,8 @@
     "test": "node --test --import tsx src/*.test.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-comprehendmedical": "^3.687.0",
-    "@aws-sdk/client-textract": "^3.687.0"
+    "@aws-sdk/client-comprehendmedical": "^3.1058.0",
+    "@aws-sdk/client-textract": "^3.1058.0"
   },
   "devDependencies": {
     "@types/node": "^22.9.0",
